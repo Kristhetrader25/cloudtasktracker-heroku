@@ -65,7 +65,17 @@
 
       
 
-      
+      	<!-- Spring AOP for logging interceptors -->
+	  	<dependency>
+    		<groupId>org.springframework.boot</groupId>
+    		<artifactId>spring-boot-starter-aop</artifactId>
+	  	</dependency>
+
+	  	<!-- Logging framework -->
+	  	<dependency>
+    		<groupId>org.slf4j</groupId>
+    		<artifactId>slf4j-api</artifactId>
+	  	</dependency>
 
         <!-- Optional developer tools for automatic restart during development -->
         <dependency>
